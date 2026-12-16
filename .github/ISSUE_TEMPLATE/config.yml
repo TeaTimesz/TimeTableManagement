@@ -2,4 +2,4 @@ blank_issues_enabled: true
 issue_templates:
   - name: "Product Backlog"
     title: "[Product Backlog]: "
-    body: "./ISSUE_TEMPLATE/product_backlog_template.md"
+    body: "./ISSUE_TEMPLATE/product_backlog_issue_template.md"
